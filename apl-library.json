@@ -1,20 +1,20 @@
 {
-  "name": "anta",
-  "package": "anta",
-  "version": "1.0.0",
-  "title": "مكتبة anta — مكتبة anta للغة APL للغة APL",
-  "description": "مكتبة anta للغة APL. كلمات عربية للغة APL تلف حزمة anta.",
-  "entry": "anta_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "anta"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "anta"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-anta"
+ "name": "anta",
+ "package": "anta",
+ "version": "1.0.0",
+ "title": "مكتبة anta للغة APL",
+ "description": "مكتبة anta للغة APL. كلمات عربية للغة APL تلف حزمة anta.",
+ "entry": "anta_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "anta"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "anta"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-anta"
 }
