@@ -3,7 +3,7 @@
  "package": "anta",
  "version": "1.0.0",
  "title": "مكتبة anta للغة APL",
- "description": "مكتبة anta للغة APL. كلمات عربية للغة APL تلف حزمة anta.",
+ "description": "أتمتة اختبار شبكات Arista بأسماء عربية: تشغيل الاختبارات وجمع سجلات الفشل.",
  "entry": "anta_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
